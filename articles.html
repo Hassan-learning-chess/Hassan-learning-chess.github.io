@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مقالات تعلّم الشطرنج للمبتدئين | شطرنج من الصفر</title>
+<meta name="description" content="مقالات عربية بسيطة لتعلّم الشطرنج من الصفر: حركة القطع، مبادئ الافتتاح، وأفكار كش مات للمبتدئين.">
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Changa:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eaf6ff;--surface:#fff;--ink:#2b2d42;--muted:#5c6078;--accent:#ffc83d}
+*{box-sizing:border-box}
+body{margin:0;background-color:var(--bg);color:var(--ink);font-family:"Tajawal",system-ui,sans-serif;line-height:1.95;font-size:18px;font-weight:500}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding:16px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-weight:800;font-size:22px;text-decoration:none;color:var(--ink);background:var(--accent);border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:2px 14px}
+nav a{margin-inline-start:14px;text-decoration:none;color:var(--ink);font-weight:800}
+h1{font-size:clamp(28px,6vw,44px);margin:20px 0 8px}
+article{background:var(--surface);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:22px;margin:22px 0}
+article h2{margin:0 0 8px;font-size:26px}
+article h3{margin:18px 0 2px;font-size:20px}
+.toc{background:var(--surface);border:3px solid var(--ink);padding:14px 22px;margin:14px 0}
+.toc a,footer a{color:var(--ink);font-weight:800}
+.btn{display:inline-block;background:var(--accent);color:var(--ink);font-weight:800;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:8px 20px;text-decoration:none}
+footer{padding:30px 0 70px;text-align:center;font-size:15px;font-weight:800}
+</style>
+<style id="theme">
+:root{--bg:#fff1e0;--surface:#ffffff;--ink:#241047;--muted:#6a5a8c;--sq-l:#ffe8cc;--sq-d:#b384f5;--accent:#2ee6c5;--accent2:#ff8cc3;--hl:#ff4f9a}
+body{font-family:"Changa","Tajawal",system-ui,sans-serif;background-color:var(--bg);background-image:radial-gradient(#f3d3ff 2.5px,transparent 2.5px);background-size:26px 26px;background-position:0 0}
+h1,h2,h3,.btn,.logo,.cname{font-family:"Rakkas","Changa",sans-serif;font-weight:400}
+h1{font-size:clamp(36px,7vw,62px);line-height:1.2;background:linear-gradient(90deg,#7a43d6,#ff4f9a);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(26px,4.5vw,36px)}
+.btn{font-size:1.15em;letter-spacing:.3px}
+.btn:hover{background:#8ff5e1}
+.btn.alt:hover{background:#f3e8ff}
+.btn,.panel,.toc,article,.card,h2,.bubble{border-radius:14px}
+.sq.l::before,.sq.l::after{color:#8a5bd8}
+.sq.d::before,.sq.d::after{color:#ffe8cc}
+.logo{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;display:inline-flex;align-items:center;gap:12px;color:var(--ink)}
+.logo .mark{flex:none;filter:drop-shadow(4px 4px 0 #241047);transition:transform .25s}
+.logo:hover .mark{transform:rotate(-6deg) scale(1.05)}
+.logo .wm b{display:block;font-size:40px;line-height:1;font-weight:400;color:#241047;text-shadow:3px 3px 0 #ff8cc3}
+.logo .wm small{display:inline-block;font-family:"Rakkas","Changa",sans-serif;font-size:16px;font-weight:400;color:#fff;background:#241047;padding:0 12px;border-radius:20px;margin-top:4px;letter-spacing:.5px}
+nav a{font-family:"Rakkas","Changa",sans-serif;font-weight:400;font-size:19px;color:#241047;padding:2px 8px;border-radius:8px;transition:background .15s}nav a:hover{background:#ffd9ec}
+.logo .lg-crown,.logo .lg-ring,.logo .lg-s1,.logo .lg-s2{transform-box:fill-box;transform-origin:center}
+.logo .wm b{transition:transform .25s}
+.logo:hover .wm b{transform:translateY(-3px) rotate(-2deg)}
+.logo:hover .lg-crown{animation:lgcrown .55s ease-in-out infinite alternate}
+.logo:hover .lg-ring{stroke-dasharray:5 3.4;animation:lgspin 1.4s linear infinite}
+.logo:hover .lg-s1{animation:lgtw .6s ease-in-out infinite alternate}
+.logo:hover .lg-s2{animation:lgtw .6s .3s ease-in-out infinite alternate}
+@keyframes lgcrown{to{transform:translateY(-3px) rotate(-8deg)}}
+@keyframes lgspin{to{transform:rotate(360deg)}}
+@keyframes lgtw{from{transform:scale(1) rotate(0)}to{transform:scale(1.6) rotate(45deg)}}
+@media (prefers-reduced-motion:reduce){.logo *{animation:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="index.html"><svg class="mark" viewBox="0 0 64 64" width="66" height="66" aria-hidden="true"><defs><clipPath id="bd"><path d="M25.5 31.5c0 8-1 12-5.5 17.5h24c-4.5-5.5-5.5-9.5-5.5-17.5z"/></clipPath></defs><rect x="2" y="2" width="60" height="60" rx="18" fill="#7a43d6" stroke="#241047" stroke-width="3"/><path class="lg-s1" d="M11 9l1.6 4.4L17 15l-4.4 1.6L11 21l-1.6-4.4L5 15l4.4-1.6z" fill="#fff"/><path class="lg-s2" d="M53 38l1.2 3.3 3.3 1.2-3.3 1.2L53 47l-1.2-3.3-3.3-1.2 3.3-1.2z" fill="#ffc83d"/><g transform="translate(0 3)"><path d="M25.5 31.5c0 8-1 12-5.5 17.5h24c-4.5-5.5-5.5-9.5-5.5-17.5z" fill="#fff"/><g clip-path="url(#bd)"><rect x="20" y="31" width="6" height="6" fill="#ff6fae"/><rect x="20" y="43" width="6" height="6" fill="#ff6fae"/><rect x="26" y="37" width="6" height="6" fill="#ff6fae"/><rect x="32" y="31" width="6" height="6" fill="#ff6fae"/><rect x="32" y="43" width="6" height="6" fill="#ff6fae"/><rect x="38" y="37" width="6" height="6" fill="#ff6fae"/></g><path d="M25.5 31.5c0 8-1 12-5.5 17.5h24c-4.5-5.5-5.5-9.5-5.5-17.5z" fill="none" stroke="#241047" stroke-width="2.4" stroke-linejoin="round"/><rect x="22" y="27" width="20" height="5.5" rx="2.7" fill="#ffc83d" stroke="#241047" stroke-width="2.4"/><rect x="16" y="48" width="32" height="8" rx="4" fill="#2ee6c5" stroke="#241047" stroke-width="2.4"/><circle cx="32" cy="19" r="7.5" fill="none" stroke="#241047" stroke-width="7.6"/><circle class="lg-ring" cx="32" cy="19" r="7.5" fill="none" stroke="#2ee6c5" stroke-width="3.6"/></g><g class="lg-crown"><path transform="rotate(10 32 8)" d="M25 11.5L26 4.5l3.6 3.7L32 3l2.4 5.2L38 4.5l1 7z" fill="#ffc83d" stroke="#241047" stroke-width="2" stroke-linejoin="round"/></g></svg>
+<span class="wm"><b>شطرنج</b><small>من الصفر</small></span></a>
+  <nav aria-label="التنقل"><a href="index.html#game">لعبة جديدة</a><a href="index.html#puzzle">ألغاز</a><a href="index.html#quiz">كويز</a><a href="articles.html">مقالات</a><a href="contact.html">اتصل بنا</a></nav>
+</div></header>
+
+<main class="wrap">
+  <h1>مقالات تعلّم الشطرنج</h1>
+  <p>شروحات مبسّطة بالعربي لمن يبدأ الشطرنج من الصفر.</p>
+  <div class="toc"><strong>في هذه الصفحة:</strong><br>
+    <a href="#moves">1. كيف تتحرك قطع الشطرنج؟</a><br>
+    <a href="#opening">2. مبادئ الافتتاح الثلاثة</a><br>
+    <a href="#easy">3. أسهل الافتتاحات للمبتدئين</a><br>
+    <a href="#mate">4. كيف تحقق كش مات بسيط؟</a>
+  </div>
+
+  <article id="moves">
+    <h2>كيف تتحرك قطع الشطرنج؟</h2>
+    <p>يبدأ كل لاعب بست عشرة قطعة: ملك، ووزير، وبرجان، وفيلان، وحصانان، وثمانية جنود. معرفة حركة كل قطعة هي أول خطوة قبل أي خطة.</p>
+    <h3>الملك</h3>
+    <p>يتحرك مربعًا واحدًا في أي اتجاه. هو أهم قطعة، فإذا حوصر ولم يستطع الهرب انتهت المباراة. ولا يجوز أن تضعه في مربع مهدَّد.</p>
+    <h3>الوزير</h3>
+    <p>أقوى قطعة. يتحرك أي عدد من المربعات أفقيًا أو رأسيًا أو قطريًا، بشرط ألا تعترضه قطعة في الطريق.</p>
+    <h3>البرج والفيل</h3>
+    <p>البرج يتحرك أفقيًا ورأسيًا فقط. والفيل يتحرك قطريًا فقط، ولذلك يبقى كل فيل على لون واحد من المربعات طوال المباراة.</p>
+    <h3>الحصان</h3>
+    <p>يتحرك على شكل حرف L: مربعان في اتجاه ثم مربع في اتجاه عمودي عليه. وهو القطعة الوحيدة التي تقفز فوق القطع الأخرى.</p>
+    <h3>الجندي</h3>
+    <p>يتقدم مربعًا واحدًا للأمام، ومن مكانه الأول يستطيع التقدم مربعين. لكنه يأكل قطريًا فقط. وإذا وصل إلى آخر صف يتحول إلى قطعة أخرى، وغالبًا ما يختار اللاعب وزيرًا.</p>
+  </article>
+
+  <article id="opening">
+    <h2>مبادئ الافتتاح الثلاثة</h2>
+    <p>لا تحتاج إلى حفظ عشرات الافتتاحيات في البداية. يكفي أن تلتزم بثلاثة مبادئ في أول عشر حركات تقريبًا.</p>
+    <h3>1. سيطر على المركز</h3>
+    <p>حرّك جنديًا أو جنديين في المنتصف، مثل جندي الملك أو جندي الوزير. القطع في المركز تصل إلى أماكن أكثر على الرقعة، وتكون أقوى.</p>
+    <h3>2. طوّر قطعك</h3>
+    <p>أخرج الأحصنة والفيلة إلى أماكن نشطة قبل البرجين والوزير. تجنب تحريك القطعة نفسها مرتين في الافتتاح من دون سبب، ولا تخرج الوزير مبكرًا لأن الخصم سيهاجمه ويكسب وقتًا.</p>
+    <h3>3. أمّن ملكك</h3>
+    <p>التبييت (Castling) يضع الملك في مكان أكثر أمانًا ويُنشّط البرج في الوقت نفسه. حاول أن تبيّت خلال الحركات العشر الأولى.</p>
+    <p>وبعد أن تتقن هذه المبادئ، تعلّم افتتاحية واحدة بسيطة بالأبيض وأخرى بالأسود، ثم توسّع بالتدريج.</p>
+  </article>
+
+    <article id="easy">
+    <h2>أسهل الافتتاحات للمبتدئين</h2>
+    <p>لا تحتاج إلى مئات الحركات المحفوظة. هذه ثلاث افتتاحيات بسيطة، تتبع مبادئ المركز والتطوير والتبييت، وتناسب البداية.</p>
+    <h3>1. الافتتاحية الإيطالية (بالأبيض)</h3>
+    <p>الحركات: e4 ثم Nf3 ثم Bc4. تتقدم بجندي الملك، وتُخرج الحصان والفيل إلى مربعات نشطة، ويستهدف الفيل ضعف الخصم عند الجندي f7. بعدها بيّت واستعد لدفع جندي d في المركز.</p>
+    <h3>2. نظام لندن (بالأبيض)</h3>
+    <p>الحركات الأساسية: d4 ثم Bf4 ثم e3 ثم Nf3. ميزته أنك تلعب بالترتيب نفسه تقريبًا ضد معظم ردود الخصم، فلا تحتاج إلى حفظ كثير. وهو مناسب لمن يريد بناءً ثابتًا وآمنًا.</p>
+    <h3>3. دفاع كارو كان (بالأسود)</h3>
+    <p>الحركات: يلعب الأبيض e4 فترد بـ c6، ثم d4 فترد بـ d5. هيكل صلب وآمن للملك، والأفكار فيه سهلة الفهم، وفيه قلّة من الأفخاخ المبكرة التي تؤذي المبتدئ.</p>
+    <p>جرّب أيًّا منها في <a href="index.html#game">اللعبة</a> أمام الكمبيوتر، وسيصحح لك مدرب الموقع الأخطاء أثناء اللعب.</p>
+  </article>
+
+<article id="mate">
+    <h2>كيف تحقق كش مات بسيط؟</h2>
+    <p>الكش مات يحدث عندما يتعرض الملك للتهديد (كش) ولا يملك الخصم أي وسيلة لإنقاذه: لا يستطيع الهرب، ولا الأكل، ولا الحجب. وهذه أفكار مبسطة يتدرب عليها كل مبتدئ.</p>
+    <h3>كش مات الصف الأخير</h3>
+<p>يحدث عندما يكون الملك على صفه الأخير ومحاصرًا بجنوده، فيوجّه البرج أو الوزير كشًا على هذا الصف ولا يجد الملك مربعًا يهرب إليه. ولتتجنبه في مباراتك، حرّك جنديًا أمام ملكك لتصنع له مربع هروب.</p>
+<h3>كش مات الوزير مع الملك</h3>
+<p>يمكن للوزير بمساعدة ملكك أن يحاصر ملك الخصم عند حافة الرقعة. قرّب ملكك من ملك الخصم، ثم ضع الوزير على بُعد حركة حصان منه لتحاصره خطوة بعد خطوة. وانتبه: إذا لم يعد للخصم أي حركة قانونية ولم يكن ملكه في كش، فالنتيجة تعادل بالخنق (Stalemate) وليست فوزًا.</p>
+<h3>نصيحة للتدرب</h3>
+    <p>قبل كل حركة اسأل نفسك ثلاثة أسئلة: ماذا يهدد خصمي الآن؟ هل قطعتي محمية؟ وهل توجد ضربة قوية مثل كش أو أكل؟ هذه العادة تمنعك من أغلب الأخطاء الشائعة. وجرّب <a href="index.html#puzzle">ألغاز كش مات</a> في الموقع لتتدرب على ذلك.</p>
+  </article>
+
+  <p><a class="btn" href="index.html">الرجوع للرئيسية ↩</a></p>
+</main>
+
+<footer><div class="wrap">© 2026 شطرنج من الصفر · <a href="articles.html">مقالات</a> · <a href="contact.html">اتصل بنا</a> · <a href="privacy.html">سياسة الخصوصية</a></div></footer>
+</body>
+</html>

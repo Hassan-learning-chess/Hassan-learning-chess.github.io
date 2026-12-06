@@ -3,8 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8824522378178071"
-     crossorigin="anonymous"></script>
 <style>:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}</style>
 <title>تعلّم الشطرنج من الصفر بالعربي | العب ضد الكمبيوتر وحل الألغاز</title>
 <meta name="description" content="العب شطرنج ضد الكمبيوتر بأربع مستويات، حل ألغاز كش مات، واختبر معلوماتك بكويزات للمبتدئين والمتوسطين. بالعربي ومجاناً.">
@@ -15,7 +13,7 @@
 <meta property="og:locale" content="ar_EG">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rakkas&family=Changa:wght@400;500;700&family=Press+Start+2P&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"شطرنج من الصفر","inLanguage":"ar","url":"https://hassan-learning-chess.github.io/"}
 </script>
@@ -78,7 +76,6 @@ select{padding:6px 10px;border-radius:0;border:3px solid var(--ink);background:#
 .plan li:last-child{border-bottom:0}
 .plan strong{color:var(--hl)}
 footer{padding:30px 0 70px;color:var(--ink);text-align:center;font-size:15px;font-weight:800}
-.daily-done{color:var(--ok);font-weight:800}.daily-progress{color:var(--muted);font-size:15px;font-weight:800}
 .owner{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));inset-inline-start:12px;background:var(--accent2);color:var(--ink);padding:4px 14px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-size:14px;font-weight:800;z-index:5}
 @media(max-width:780px){.lab,.questions{grid-template-columns:1fr}.plan li{grid-template-columns:1fr;gap:0}nav a{margin-inline-start:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:active{transform:none}}
@@ -120,11 +117,42 @@ a.btn{text-decoration:none;display:inline-block;color:var(--ink)}
 .analysis li.good{border-inline-start-color:var(--ok)}.analysis li.warn{border-inline-start-color:#d98a00}.analysis li.bad{border-inline-start-color:var(--bad)}
 @media(prefers-reduced-motion:reduce){.pc{transition:none}}
 </style>
+<style id="theme">
+:root{--bg:#fff1e0;--surface:#ffffff;--ink:#241047;--muted:#6a5a8c;--sq-l:#ffe8cc;--sq-d:#b384f5;--accent:#2ee6c5;--accent2:#ff8cc3;--hl:#ff4f9a}
+body{font-family:"Changa","Tajawal",system-ui,sans-serif;background-color:var(--bg);background-image:radial-gradient(#f3d3ff 2.5px,transparent 2.5px);background-size:26px 26px;background-position:0 0}
+h1,h2,h3,.btn,.logo,.cname{font-family:"Rakkas","Changa",sans-serif;font-weight:400}
+h1{font-size:clamp(36px,7vw,62px);line-height:1.2;background:linear-gradient(90deg,#7a43d6,#ff4f9a);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:clamp(26px,4.5vw,36px)}
+.btn{font-size:1.15em;letter-spacing:.3px}
+.btn:hover{background:#8ff5e1}
+.btn.alt:hover{background:#f3e8ff}
+.btn,.panel,.toc,article,.card,h2,.bubble{border-radius:14px}
+.sq.l::before,.sq.l::after{color:#8a5bd8}
+.sq.d::before,.sq.d::after{color:#ffe8cc}
+.logo{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;display:inline-flex;align-items:center;gap:12px;color:var(--ink)}
+.logo .mark{flex:none;filter:drop-shadow(4px 4px 0 #241047);transition:transform .25s}
+.logo:hover .mark{transform:rotate(-6deg) scale(1.05)}
+.logo .wm b{display:block;font-size:40px;line-height:1;font-weight:400;color:#241047;text-shadow:3px 3px 0 #ff8cc3}
+.logo .wm small{display:inline-block;font-family:"Rakkas","Changa",sans-serif;font-size:16px;font-weight:400;color:#fff;background:#241047;padding:0 12px;border-radius:20px;margin-top:4px;letter-spacing:.5px}
+nav a{font-family:"Rakkas","Changa",sans-serif;font-weight:400;font-size:19px;color:#241047;padding:2px 8px;border-radius:8px;transition:background .15s}nav a:hover{background:#ffd9ec}
+.logo .lg-crown,.logo .lg-ring,.logo .lg-s1,.logo .lg-s2{transform-box:fill-box;transform-origin:center}
+.logo .wm b{transition:transform .25s}
+.logo:hover .wm b{transform:translateY(-3px) rotate(-2deg)}
+.logo:hover .lg-crown{animation:lgcrown .55s ease-in-out infinite alternate}
+.logo:hover .lg-ring{stroke-dasharray:5 3.4;animation:lgspin 1.4s linear infinite}
+.logo:hover .lg-s1{animation:lgtw .6s ease-in-out infinite alternate}
+.logo:hover .lg-s2{animation:lgtw .6s .3s ease-in-out infinite alternate}
+@keyframes lgcrown{to{transform:translateY(-3px) rotate(-8deg)}}
+@keyframes lgspin{to{transform:rotate(360deg)}}
+@keyframes lgtw{from{transform:scale(1) rotate(0)}to{transform:scale(1.6) rotate(45deg)}}
+@media (prefers-reduced-motion:reduce){.logo *{animation:none!important}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="logo" href="#" data-go="">♞ شطرنج من الصفر</a>
-  <nav aria-label="التنقل"><a href="#game" data-go="game">لعبة جديدة</a><a href="#puzzle" data-go="puzzle">ألغاز</a><a href="#quiz" data-go="quiz">كويز</a></nav>
+  <a class="logo" href="#" data-go=""><svg class="mark" viewBox="0 0 64 64" width="66" height="66" aria-hidden="true"><defs><clipPath id="bd"><path d="M25.5 31.5c0 8-1 12-5.5 17.5h24c-4.5-5.5-5.5-9.5-5.5-17.5z"/></clipPath></defs><rect x="2" y="2" width="60" height="60" rx="18" fill="#7a43d6" stroke="#241047" stroke-width="3"/><path class="lg-s1" d="M11 9l1.6 4.4L17 15l-4.4 1.6L11 21l-1.6-4.4L5 15l4.4-1.6z" fill="#fff"/><path class="lg-s2" d="M53 38l1.2 3.3 3.3 1.2-3.3 1.2L53 47l-1.2-3.3-3.3-1.2 3.3-1.2z" fill="#ffc83d"/><g transform="translate(0 3)"><path d="M25.5 31.5c0 8-1 12-5.5 17.5h24c-4.5-5.5-5.5-9.5-5.5-17.5z" fill="#fff"/><g clip-path="url(#bd)"><rect x="20" y="31" width="6" height="6" fill="#ff6fae"/><rect x="20" y="43" width="6" height="6" fill="#ff6fae"/><rect x="26" y="37" width="6" height="6" fill="#ff6fae"/><rect x="32" y="31" width="6" height="6" fill="#ff6fae"/><rect x="32" y="43" width="6" height="6" fill="#ff6fae"/><rect x="38" y="37" width="6" height="6" fill="#ff6fae"/></g><path d="M25.5 31.5c0 8-1 12-5.5 17.5h24c-4.5-5.5-5.5-9.5-5.5-17.5z" fill="none" stroke="#241047" stroke-width="2.4" stroke-linejoin="round"/><rect x="22" y="27" width="20" height="5.5" rx="2.7" fill="#ffc83d" stroke="#241047" stroke-width="2.4"/><rect x="16" y="48" width="32" height="8" rx="4" fill="#2ee6c5" stroke="#241047" stroke-width="2.4"/><circle cx="32" cy="19" r="7.5" fill="none" stroke="#241047" stroke-width="7.6"/><circle class="lg-ring" cx="32" cy="19" r="7.5" fill="none" stroke="#2ee6c5" stroke-width="3.6"/></g><g class="lg-crown"><path transform="rotate(10 32 8)" d="M25 11.5L26 4.5l3.6 3.7L32 3l2.4 5.2L38 4.5l1 7z" fill="#ffc83d" stroke="#241047" stroke-width="2" stroke-linejoin="round"/></g></svg>
+<span class="wm"><b>شطرنج</b><small>من الصفر</small></span></a>
+  <nav aria-label="التنقل"><a href="#game" data-go="game">لعبة جديدة</a><a href="#puzzle" data-go="puzzle">ألغاز</a><a href="#quiz" data-go="quiz">كويز</a><a href="articles.html">مقالات</a><a href="contact.html">اتصل بنا</a></nav>
 </div></header>
 
 <main id="view-home">
@@ -137,17 +165,6 @@ a.btn{text-decoration:none;display:inline-block;color:var(--ink)}
       <a class="btn alt big" href="#quiz" data-go="quiz">كويز</a>
     </div>
   </div>
-  <section id="daily"><div class="wrap">
-    <h2>🏆 تحدي الشطرنج اليومي</h2>
-    <p class="lead">اختبر معلوماتك كل يوم، واجمع النقاط. يتجدد التحدي تلقائياً كل يوم.</p>
-    <div class="panel" style="max-width:720px">
-      <div class="ctrl"><label>اختر المستوى<select id="dailyLevel"><option value="easy">سهل</option><option value="medium">متوسط</option><option value="hard">صعب</option></select></label>
-      <span style="font-weight:800;align-self:end">⭐ نقاطك: <span id="dailyScore">0</span></span></div>
-      <div id="dailyQuestion" aria-live="polite"><p>اضغط ابدأ لتبدأ تحدي اليوم.</p></div>
-      <button class="btn" id="dailyStart">ابدأ التحدي</button>
-      <p class="hint" id="dailyFeedback"></p>
-    </div>
-  </div></section>
   <section id="questions"><div class="wrap">
     <h2>ثلاث أسئلة قبل كل حركة</h2>
     <p class="lead">أغلب الخسارات عند المبتدئين سببها قطعة اتسابت أو تهديد اتنسى.</p>
@@ -156,6 +173,16 @@ a.btn{text-decoration:none;display:inline-block;color:var(--ink)}
       <div class="q"><b>عندي قطعة من غير حماية؟</b>أي قطعة ملهاش حماية ممكن تتاخد.</div>
       <div class="q"><b>عنده قطعة من غير حماية؟</b>ممكن تقدر تاخدها أو تهاجمها.</div>
     </div>
+  </div></section>
+  <section id="read"><div class="wrap">
+    <h2>اقرأ وتعلّم</h2>
+    <p>مقالات مبسطة بالعربي، ابدأ بأي واحدة منها:</p>
+    <p>
+      <a class="btn alt" href="articles.html#moves">حركة القطع</a>
+      <a class="btn alt" href="articles.html#opening">مبادئ الافتتاح</a>
+      <a class="btn" href="articles.html#easy">أسهل الافتتاحات ←</a>
+      <a class="btn alt" href="articles.html#mate">كش مات بسيط</a>
+    </p>
   </div></section>
   <section id="plan"><div class="wrap">
     <h2>خطة تدريب أسبوعية</h2>
@@ -217,65 +244,13 @@ a.btn{text-decoration:none;display:inline-block;color:var(--ink)}
   </div>
 </div></main>
 
-<footer><div class="wrap">© 2026 <span class="ownerName"></span></div></footer>
+<footer><div class="wrap">© 2026 <span class="ownerName"></span> · <a href="articles.html" style="color:var(--ink)">مقالات</a> · <a href="contact.html" style="color:var(--ink)">اتصل بنا</a> · <a href="privacy.html" style="color:var(--ink)">سياسة الخصوصية</a></div></footer>
 
 <script>
 // ===== غيّر اسمك هنا =====
 var OWNER = "ALHASSAN EMAD";
 // ==========================
 document.querySelector(".ownerName").textContent = OWNER;
-
-/* ===== التحدي اليومي: 3 مستويات + حفظ النقاط على نفس الجهاز ===== */
-var DAILY_BANK={
- easy:[
-  {q:"أي قطعة تتحرك على شكل حرف L؟",o:["الفيل","الحصان","القلعة"],a:1,e:"الحصان يتحرك على شكل حرف L."},
-  {q:"كم عدد القطع التي يبدأ بها كل لاعب؟",o:["12","16","20"],a:1,e:"كل لاعب يبدأ بـ16 قطعة."},
-  {q:"أي قطعة تتحرك قطرياً؟",o:["الفيل","القلعة","الملك فقط"],a:0,e:"الفيل يتحرك قطرياً."},
-  {q:"ماذا يعني كش مات؟",o:["تهديد عادي","انتهاء المباراة بفوز المهاجم","تعادل"],a:1,e:"كش مات يعني أن الملك مهدد ولا توجد حركة قانونية لإنقاذه."}
- ],
- medium:[
-  {q:"ما معنى Fork في الشطرنج؟",o:["مهاجمة قطعتين في وقت واحد","حماية الملك","تبديل قطعتين"],a:0,e:"Fork هو هجوم مزدوج على هدفين أو أكثر."},
-  {q:"متى يحدث التعادل بالخنق (Stalemate)؟",o:["الملك في كش","لا توجد حركة قانونية والملك ليس في كش","عند خسارة الوزير"],a:1,e:"لا توجد حركة قانونية والملك ليس في كش."},
-  {q:"ما الهدف الأساسي من التبييت؟",o:["حماية الملك وتفعيل القلعة","كسب وزير","إعادة بيدق"],a:0,e:"التبييت يساعد على أمان الملك وتطوير القلعة."},
-  {q:"ما المقصود بتثبيت قطعة (Pin)؟",o:["منعها من الحركة بسبب قطعة مهمة خلفها","مهاجمة الملك مباشرة","تحريك بيدقين"],a:0,e:"القطعة المثبتة لا تستطيع التحرك دون تعريض قطعة أهم خلفها."}
- ],
- hard:[
-  {q:"أي شرط من التالي يلزم لصحة التبييت؟",o:["ألا يكون الملك قد تحرك سابقاً","أن يكون الوزير قد خرج","أن يكون هناك كش"],a:0,e:"يجب ألا يكون الملك قد تحرك، وألا يمر أو ينتهي في مربع مهدد."},
-  {q:"ما اسم الوضع الذي يتكرر فيه نفس الوضع ثلاث مرات؟",o:["تعادل بالتكرار","كش مات","ترقية"],a:0,e:"يمكن المطالبة بالتعادل عند تكرار الوضع ثلاث مرات وفق القواعد."},
-  {q:"ما المقصود بالـ Discovered Attack؟",o:["هجوم يظهر بعد إبعاد قطعة","تضحية بالملك","تبييت طويل"],a:0,e:"تحريك قطعة يكشف خط هجوم قطعة أخرى كانت خلفها."},
-  {q:"ما الحد الأدنى من القطع اللازمة لكش مات؟",o:["ملك ووزير ضد ملك","ملكان فقط","ملك وحصان ضد ملك دائماً"],a:0,e:"ملك ووزير ضد ملك يستطيع تحقيق كش مات."}
- ]
-};
-var dailyIndex=0,dailyQuestion=null,dailyAnswered=false;
-function dayKey(){var d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate();}
-function dailyStore(){try{return JSON.parse(localStorage.getItem("hassanDailyChess")||"{}")}catch(e){return {}}}
-function dailyRefreshScore(){var s=dailyStore();document.getElementById("dailyScore").textContent=s.total||0;}
-function dailyStart(){
- var level=document.getElementById("dailyLevel").value, bank=DAILY_BANK[level];
- var seed=dayKey().split("").reduce(function(a,c){return a+c.charCodeAt(0)},0);
- dailyIndex=(seed+(level==="easy"?0:level==="medium"?1:2))%bank.length;
- dailyQuestion=bank[dailyIndex];dailyAnswered=false;
- var key=dayKey()+"_"+level, saved=dailyStore(), box=document.getElementById("dailyQuestion");
- document.getElementById("dailyFeedback").textContent="";
- if(saved[key]){box.innerHTML='<p class="daily-done">أنهيت تحدي هذا المستوى اليوم! ارجع بكرة لتحدٍ جديد.</p><p>'+dailyQuestion.q+'</p>';document.getElementById("dailyStart").textContent="تم الحل اليوم";document.getElementById("dailyStart").disabled=true;return;}
- var html='<p class="daily-progress">تحدي اليوم — '+(level==="easy"?"سهل":level==="medium"?"متوسط":"صعب")+'</p><p style="font-weight:800">'+dailyQuestion.q+'</p>';
- dailyQuestion.o.forEach(function(o,i){html+='<button class="opt daily-option" data-answer="'+i+'">'+o+'</button>';});
- box.innerHTML=html;document.getElementById("dailyStart").textContent="ابدأ من جديد";document.getElementById("dailyStart").disabled=false;
- box.querySelectorAll(".daily-option").forEach(function(b){b.onclick=function(){dailyAnswer(+b.dataset.answer,level,key);};});
-}
-function dailyAnswer(choice,level,key){if(dailyAnswered)return;dailyAnswered=true;
- var right=choice===dailyQuestion.a,box=document.getElementById("dailyQuestion");
- box.querySelectorAll("button").forEach(function(b){b.disabled=true;if(+b.dataset.answer===dailyQuestion.a)b.classList.add("right");});
- if(!right)box.querySelectorAll("button")[choice].classList.add("wrong");
- var s=dailyStore();s[key]=true;if(right)s.total=(s.total||0)+(level==="easy"?10:level==="medium"?20:30);else s.total=s.total||0;
- try{localStorage.setItem("hassanDailyChess",JSON.stringify(s));}catch(e){}
- document.getElementById("dailyFeedback").textContent=(right?"إجابة صحيحة! ربحت "+(level==="easy"?10:level==="medium"?20:30)+" نقطة. ":"إجابة غير صحيحة. ")+dailyQuestion.e;
- dailyRefreshScore();document.getElementById("dailyStart").textContent="تم الحل اليوم";document.getElementById("dailyStart").disabled=true;
-}
-document.getElementById("dailyStart").addEventListener("click",dailyStart);
-document.getElementById("dailyLevel").addEventListener("change",function(){document.getElementById("dailyStart").disabled=false;document.getElementById("dailyStart").textContent="ابدأ التحدي";document.getElementById("dailyQuestion").innerHTML="<p>اضغط ابدأ لتبدأ تحدي اليوم.</p>";document.getElementById("dailyFeedback").textContent="";});
-dailyRefreshScore();
-
 
 /* ===== محرك الشطرنج (داخل الملف، بدون إنترنت) ===== */
 function Chess(fen){
@@ -774,10 +749,5 @@ function showQ(){
 
 route(location.hash.replace("#",""));
 </script>
-<footer style="text-align:center;padding:1.5rem 1rem">
-  <a href="privacy-policy.html">سياسة الخصوصية</a>
-</footer>
-</body>
-</html>
 </body>
 </html>
